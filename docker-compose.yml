@@ -82,7 +82,11 @@ services:
     restart: unless-stopped
 
   frontend:
-    build: ./frontend
+    build:
+      context: ./frontend
+      # The Vite dev server (hot reload). The cluster runs the "runtime"
+      # target instead: built static files served by nginx.
+      target: dev
     environment:
       VITE_API_PROXY_TARGET: ${VITE_API_PROXY_TARGET:-http://backend:8000}
       # Public test address (prototype): host names allowed besides localhost, comma-separated.

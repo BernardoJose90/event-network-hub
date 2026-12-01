@@ -77,7 +77,7 @@ jobs:
             target: runtime
           - name: web
             context: frontend
-            target: ""
+            target: runtime
           - name: gotenberg
             context: gotenberg
             target: ""

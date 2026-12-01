@@ -1,6 +1,6 @@
 """Notifications API: the in-app notification centre, live updates, preferences, browser push
 subscriptions and publish followers. TEST ONLY identity (X-Role / X-User; the live stream takes
-them as query parameters because EventSource can't send headers).
+them as query parameters because EventSource can't send headers)..
 """
 
 from __future__ import annotations

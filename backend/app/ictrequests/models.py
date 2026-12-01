@@ -23,7 +23,7 @@ KINDS = {"wired": "Wired connection", "wifi": "Private Wi-Fi network"}
 STATUSES = {"submitted": "Submitted", "needs_info": "Needs more information", "approved": "Approved",
             "declined": "Declined"}
 
-# Team templates: what each team usually connects, and its usual power-over-Ethernet answer.
+# Team templates: what each team usually connects, and its usual power-over-Ethernet answer..
 TEAM_DEFAULTS = {
     "av": {"devices": ["Video encoder", "Audio mixer", "Streaming PC", "Show control laptop", "Video wall controller"],
            "poe": "no"},

@@ -25,7 +25,15 @@ FROM gotenberg/gotenberg:8.40.0
 
 USER root
 
+# --only-upgrade chromium: the upstream image's Chromium can lag Debian's
+# security updates, and CI's Trivy gate fails on fixed CRITICAL CVEs
+# (2026-12: CVE-2026-118333/118337, fixed in 156.0.8078.108-1~deb13u1).
+# Pulls trixie's patched build on every image build. Upgrade only, so it
+# never adds packages the base image doesn't already ship.
 RUN apt-get update \
+    && apt-get install -y --no-install-recommends --only-upgrade \
+        chromium \
+        chromium-common \
     && apt-get install -y --no-install-recommends \
         fonts-lato \
         fonts-roboto \

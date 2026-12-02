@@ -101,7 +101,7 @@ jobs:
     permissions: {} # uses the app's token, not GITHUB_TOKEN
     env:
       GITOPS_REPO: BernardoJose90/Platform-Gitops
-      OVERLAY: apps/event-network-hub/envs/development/kustomization.yaml
+      OVERLAY: apps/event-network-hub/overlays/development/kustomization.yaml
     steps:
       - name: Get a token for Platform-Gitops
         id: app-token

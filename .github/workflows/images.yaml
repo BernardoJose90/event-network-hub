@@ -9,7 +9,7 @@
 # infra_shared_services account (Terraform-platform,
 # member-accounts/infra_shared_services/main.tf). Each image has its own tag
 # prefix, which is what Platform-Gitops expects
-# (apps/event-network-hub/envs/<env>/kustomization.yaml):
+# (apps/event-network-hub/overlays/<env>/kustomization.yaml):
 #
 #   backend-<commit sha>    backend/Dockerfile, runtime stage
 #   web-<commit sha>        frontend/Dockerfile
